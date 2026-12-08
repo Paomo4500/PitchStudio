@@ -1,0 +1,274 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000A /* Assets.xcassets */; };
+		000000000000000000000013 /* PianoSamples in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* PianoSamples */; };
+		000000000000000000000096 /* AudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000064 /* AudioCapture.swift */; };
+		000000000000000000000097 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000065 /* ContentView.swift */; };
+		000000000000000000000098 /* Pitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000066 /* Pitch.swift */; };
+		000000000000000000000099 /* PitchChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000067 /* PitchChart.swift */; };
+		00000000000000000000009A /* PitchMeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000068 /* PitchMeter.swift */; };
+		00000000000000000000009B /* PitchStudioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000069 /* PitchStudioApp.swift */; };
+		00000000000000000000009C /* Recording.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006A /* Recording.swift */; };
+		00000000000000000000009D /* Sheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006B /* Sheets.swift */; };
+		00000000000000000000009E /* Studio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006C /* Studio.swift */; };
+		00000000000000000000009F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000006D /* Theme.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000006 /* PitchStudio.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PitchStudio.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00000000000000000000000A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		000000000000000000000012 /* PianoSamples */ = {isa = PBXFileReference; lastKnownFileType = folder; path = PianoSamples; sourceTree = "<group>"; };
+		000000000000000000000064 /* AudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioCapture.swift; sourceTree = "<group>"; };
+		000000000000000000000065 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000066 /* Pitch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pitch.swift; sourceTree = "<group>"; };
+		000000000000000000000067 /* PitchChart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchChart.swift; sourceTree = "<group>"; };
+		000000000000000000000068 /* PitchMeter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchMeter.swift; sourceTree = "<group>"; };
+		000000000000000000000069 /* PitchStudioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitchStudioApp.swift; sourceTree = "<group>"; };
+		00000000000000000000006A /* Recording.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recording.swift; sourceTree = "<group>"; };
+		00000000000000000000006B /* Sheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sheets.swift; sourceTree = "<group>"; };
+		00000000000000000000006C /* Studio.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Studio.swift; sourceTree = "<group>"; };
+		00000000000000000000006D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000003 /* PitchStudio */,
+				000000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* PitchStudio */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000064 /* AudioCapture.swift */,
+				000000000000000000000065 /* ContentView.swift */,
+				000000000000000000000066 /* Pitch.swift */,
+				000000000000000000000067 /* PitchChart.swift */,
+				000000000000000000000068 /* PitchMeter.swift */,
+				000000000000000000000069 /* PitchStudioApp.swift */,
+				00000000000000000000006A /* Recording.swift */,
+				00000000000000000000006B /* Sheets.swift */,
+				00000000000000000000006C /* Studio.swift */,
+				00000000000000000000006D /* Theme.swift */,
+				00000000000000000000000A /* Assets.xcassets */,
+				000000000000000000000012 /* PianoSamples */,
+			);
+			path = PitchStudio;
+			sourceTree = "<group>";
+		};
+		000000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* PitchStudio.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000005 /* PitchStudio */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000000E /* Build configuration list for PBXNativeTarget "PitchStudio" */;
+			buildPhases = (
+				000000000000000000000007 /* Sources */,
+				000000000000000000000008 /* Frameworks */,
+				000000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PitchStudio;
+			productName = PitchStudio;
+			productReference = 000000000000000000000006 /* PitchStudio.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 00000000000000000000000B /* Build configuration list for PBXProject "PitchStudio" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000005 /* PitchStudio */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000011 /* Assets.xcassets in Resources */,
+				000000000000000000000013 /* PianoSamples in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000096 /* AudioCapture.swift in Sources */,
+				000000000000000000000097 /* ContentView.swift in Sources */,
+				000000000000000000000098 /* Pitch.swift in Sources */,
+				000000000000000000000099 /* PitchChart.swift in Sources */,
+				00000000000000000000009A /* PitchMeter.swift in Sources */,
+				00000000000000000000009B /* PitchStudioApp.swift in Sources */,
+				00000000000000000000009C /* Recording.swift in Sources */,
+				00000000000000000000009D /* Sheets.swift in Sources */,
+				00000000000000000000009E /* Studio.swift in Sources */,
+				00000000000000000000009F /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		00000000000000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00000000000000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		00000000000000000000000F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = YS36487WV6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PitchStudio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "音准";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "使用麦克风检测实时音准，并在你开始录音时记录声音。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gongziming.pitchstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		000000000000000000000010 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 12;
+				DEVELOPMENT_TEAM = YS36487WV6;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PitchStudio/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "音准";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "使用麦克风检测实时音准，并在你开始录音时记录声音。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gongziming.pitchstudio;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000000B /* Build configuration list for PBXProject "PitchStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000C /* Debug */,
+				00000000000000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000000E /* Build configuration list for PBXNativeTarget "PitchStudio" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00000000000000000000000F /* Debug */,
+				000000000000000000000010 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
